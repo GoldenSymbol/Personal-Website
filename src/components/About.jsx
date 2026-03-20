@@ -11,7 +11,7 @@ export default function About() {
         <div className="prose prose-slate dark:prose-invert max-w-none">
           <p className="text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
             I'm a software developer with a passion for building applications that make a difference.
-            My journey in tech has taken me from web development to mobile apps and AI-powered tools.
+            My journey in tech has taken me from web development to mobile apps and AI powered tools.
           </p>
           <p className="text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
             When I'm not coding, I enjoy learning about new technologies, contributing to open source,

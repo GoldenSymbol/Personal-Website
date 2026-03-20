@@ -1,19 +1,23 @@
 const skillCategories = [
   {
     title: 'Languages',
-    skills: ['JavaScript', 'TypeScript', 'Python', 'Java', 'Kotlin'],
+    skills: ['Python', 'C', 'C++', 'JavaScript', 'SQL', 'Assembly(MIPS)'],
   },
   {
-    title: 'Frontend',
-    skills: ['React', 'HTML/CSS', 'Tailwind CSS', 'Vite'],
+    title: 'Backend & Web',
+    skills: ['Node.js', 'REST APIs', 'HTML/CSS'],
   },
   {
-    title: 'Backend',
-    skills: ['Node.js', 'Express', 'FastAPI', 'REST APIs'],
+    title: 'Data & AI',
+    skills: ['NLP', 'TF-IDF', 'Cosine similarity', 'Pandas', 'Numpy']
   },
   {
-    title: 'Tools & Databases',
-    skills: ['Git', 'Firebase', 'MongoDB', 'PostgreSQL'],
+    title: 'Databases',
+    skills: ['SQL', 'Firebase', 'Real - time Database'],
+  },
+  {
+    title: 'Tools / Environments',
+    skills: ['Git', 'Github', 'VS Code', 'PyCharm', 'Visual Studio', 'Jupyter Notebook', 'Eclipse', 'Android Studio']
   },
 ];
 

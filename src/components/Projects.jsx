@@ -12,7 +12,7 @@ export default function Projects() {
           Projects
         </h2>
         <p className="text-slate-600 dark:text-slate-400 mb-12 max-w-2xl">
-          Here are some of my recent projects. Each one taught me something new.
+          Here are some of my recent projects. Each project represents a step forward in my journey combining problem solving and creativity.
         </p>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {projects.map((project) => (
